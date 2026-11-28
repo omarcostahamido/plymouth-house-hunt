@@ -978,8 +978,8 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-09-28",
-   "last_seen": "2026-10-12",
-   "status": "removed"
+   "last_seen": "2026-11-28",
+   "status": "active"
   },
   "https://www.onthemarket.com/details/20434701/": {
    "id": "https://www.onthemarket.com/details/20434701/",
@@ -1501,7 +1501,7 @@
    "url": "https://www.onthemarket.com/details/20820407/",
    "title": "3 Blenheim Road, Plymouth, Devon",
    "price": 140000,
-   "card_text": "Recently added Guide price £140,000 3 Blenheim Road, Plymouth, Devon Terraced house Tenure: Freehold For Sale by Online Auction Auction Clive Emson Land & Property Auctioneers - Maidstone Added < 7 days 01622 279788",
+   "card_text": "Guide price £140,000 3 Blenheim Road, Plymouth, Devon Terraced house Tenure: Freehold For Sale by Online Auction Auction Clive Emson Land & Property Auctioneers - Maidstone Added < 7 days 01622 279788",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -3931,15 +3931,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-02T16:19:15Z",
-   "found": 23,
-   "events": 1,
-   "failed_sources": [
-    "Atwell Martin Plymouth (agent)",
-    "Cross Keys Estates (agent)"
-   ]
-  },
-  {
    "at": "2026-11-02T23:57:44Z",
    "found": 24,
    "events": 1,
@@ -4379,6 +4370,15 @@
    "events": 0,
    "failed_sources": [
     "Lang Town & Country (agent)",
+    "Atwell Martin Plymouth (agent)",
+    "Cross Keys Estates (agent)"
+   ]
+  },
+  {
+   "at": "2026-11-28T22:53:02Z",
+   "found": 24,
+   "events": 0,
+   "failed_sources": [
     "Atwell Martin Plymouth (agent)",
     "Cross Keys Estates (agent)"
    ]
