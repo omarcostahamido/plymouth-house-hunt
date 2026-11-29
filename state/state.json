@@ -566,7 +566,7 @@
    "url": "https://www.onthemarket.com/details/20101752/",
    "title": "The Barbican, Plymouth",
    "price": 145000,
-   "card_text": "Spotlight Property Offers over £145,000 The Barbican, Plymouth Apartment 1 1 Tenure: Share of freehold Beautifully Presented Apartment Situated on the Historic Barbican One Large Double Bedroom haart Estate Agents - Plymouth Added > 14 days 01752 948694",
+   "card_text": "Featured Property Offers over £145,000 The Barbican, Plymouth Apartment 1 1 Tenure: Share of freehold Beautifully Presented Apartment Situated on the Historic Barbican One Large Double Bedroom Chain-free haart Estate Agents - Plymouth Added > 14 days 01752 948694",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -3931,15 +3931,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-03T14:30:08Z",
-   "found": 24,
-   "events": 0,
-   "failed_sources": [
-    "Atwell Martin Plymouth (agent)",
-    "Cross Keys Estates (agent)"
-   ]
-  },
-  {
    "at": "2026-11-03T22:24:40Z",
    "found": 24,
    "events": 0,
@@ -4380,6 +4371,15 @@
    "events": 0,
    "failed_sources": [
     "Lang Town & Country (agent)",
+    "Atwell Martin Plymouth (agent)",
+    "Cross Keys Estates (agent)"
+   ]
+  },
+  {
+   "at": "2026-11-29T23:13:43Z",
+   "found": 24,
+   "events": 0,
+   "failed_sources": [
     "Atwell Martin Plymouth (agent)",
     "Cross Keys Estates (agent)"
    ]
