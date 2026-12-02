@@ -188,7 +188,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-07-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/19649536/": {
@@ -204,7 +204,7 @@
     "Over budget — stretch (above £140,000)"
    ],
    "first_seen": "2026-07-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/19856242/": {
@@ -248,7 +248,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-07-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/19775476/": {
@@ -425,7 +425,7 @@
     "Shared ownership / share price"
    ],
    "first_seen": "2026-07-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/17171237/": {
@@ -439,7 +439,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-07-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/16705428/": {
@@ -574,7 +574,7 @@
     "Over budget — stretch (above £140,000)"
    ],
    "first_seen": "2026-08-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/19375488/": {
@@ -696,7 +696,7 @@
     "Might be a letting, not a sale (agent feeds mix both)"
    ],
    "first_seen": "2026-08-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20190673/": {
@@ -902,7 +902,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-09-21",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20389612/": {
@@ -978,7 +978,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-09-28",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20434701/": {
@@ -1023,7 +1023,7 @@
     "Auction"
    ],
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20445525/": {
@@ -1071,7 +1071,7 @@
     "Over budget — stretch (above £140,000)"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20083635/": {
@@ -1079,7 +1079,7 @@
    "url": "https://www.onthemarket.com/details/20083635/",
    "title": "Victoria Avenue, Plymouth, Devon, PL1",
    "price": 160000,
-   "card_text": "Featured Property £160,000 Victoria Avenue, Plymouth, Devon, PL1 Terraced house 3 1 Tenure: Freehold Three Bedrooms Period Property Close to Victoria Park Chain-free Miller - Plymouth Added > 14 days 01752 259485",
+   "card_text": "Spotlight Property £160,000 Victoria Avenue, Plymouth, Devon, PL1 Terraced house 3 1 Tenure: Freehold Three Bedrooms Period Property Close to Victoria Park Miller - Plymouth Added > 14 days 01752 259485",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -1087,7 +1087,7 @@
     "Over budget — stretch (above £140,000)"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.langtownandcountry.com/property/arcadia-road-elburton-plymouth/": {
@@ -1167,13 +1167,13 @@
    "url": "https://www.onthemarket.com/details/17863187/",
    "title": "Bayswater Road, Devon PL1",
    "price": 90000,
-   "card_text": "Offers over £90,000 Bayswater Road, Devon PL1 Flat 1 1 Tenure: Share of freehold One-bedroom flat with garden Chain-free Your Move - Plymouth Added > 14 days 01752 942905",
+   "card_text": "£90,000 Bayswater Road, Devon PL1 Flat 1 1 Tenure: Share of freehold One-bedroom flat with garden Chain-free Your Move - Plymouth Added > 14 days 01752 942905",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
    "flags": [],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20072342/": {
@@ -1221,7 +1221,7 @@
    ],
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-30",
-   "status": "active"
+   "status": "removed"
   },
   "https://www.so-living.co.uk/find-a-home/our-developments/devon/homes-for-resale-devon/gleaner-close-plymouth/gleaner-close-plymouth/": {
    "id": "https://www.so-living.co.uk/find-a-home/our-developments/devon/homes-for-resale-devon/gleaner-close-plymouth/gleaner-close-plymouth/",
@@ -1282,7 +1282,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/17879716/": {
@@ -1326,7 +1326,7 @@
     "Auction"
    ],
    "first_seen": "2026-11-02",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20676273/": {
@@ -1354,7 +1354,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20695964/": {
@@ -1386,7 +1386,7 @@
     "Auction"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.langtownandcountry.com/property/st-james-place-west-the-hoe-plymouth/": {
@@ -1418,7 +1418,7 @@
    ],
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-30",
-   "status": "active"
+   "status": "removed"
   },
   "https://www.onthemarket.com/details/20756660/": {
    "id": "https://www.onthemarket.com/details/20756660/",
@@ -1431,7 +1431,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20788352/": {
@@ -1447,7 +1447,7 @@
     "Auction"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20376135/": {
@@ -1463,7 +1463,7 @@
     "Over budget — stretch (above £140,000)"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20800563/": {
@@ -1477,7 +1477,7 @@
    "has_address": true,
    "flags": [],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20818081/": {
@@ -1501,7 +1501,7 @@
    "url": "https://www.onthemarket.com/details/20820407/",
    "title": "3 Blenheim Road, Plymouth, Devon",
    "price": 140000,
-   "card_text": "Guide price £140,000 3 Blenheim Road, Plymouth, Devon Terraced house Tenure: Freehold For Sale by Online Auction Auction Clive Emson Land & Property Auctioneers - Maidstone Added < 7 days 01622 279788",
+   "card_text": "Guide price £140,000 3 Blenheim Road, Plymouth, Devon Terraced house Tenure: Freehold For Sale by Online Auction Auction Clive Emson Land & Property Auctioneers - Maidstone Added < 14 days 01622 279788",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -1509,7 +1509,7 @@
     "Auction"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/18711544/": {
@@ -1517,7 +1517,7 @@
    "url": "https://www.onthemarket.com/details/18711544/",
    "title": "Providence Street, Plymouth PL4",
    "price": 160000,
-   "card_text": "Added today Offers over £160,000 Providence Street, Plymouth PL4 Terraced house 3 1 Tenure: Freehold Centrally located, close to Mutley Plain and Plymouth city centre Pilkington Estates - Stoke Added today 01752 942199",
+   "card_text": "Recently added Offers over £160,000 Providence Street, Plymouth PL4 Terraced house 3 1 Tenure: Freehold Centrally located, close to Mutley Plain and Plymouth city centre Pilkington Estates - Stoke Added < 7 days 01752 942199",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -1525,7 +1525,7 @@
     "Over budget — stretch (above £140,000)"
    ],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "active"
   },
   "https://www.onthemarket.com/details/20838443/": {
@@ -1533,54 +1533,31 @@
    "url": "https://www.onthemarket.com/details/20838443/",
    "title": "Plymouth, Devon PL4",
    "price": 110000,
-   "card_text": "Added today Offers over £110,000 Plymouth, Devon PL4 Maisonette 3 1 Tenure: Share of freehold Three-bedroom maisonette in popular St Judes, PL4 Pilkington Estates - Stoke Added today 01752 942199",
+   "card_text": "Recently added Offers over £110,000 Plymouth, Devon PL4 Maisonette 3 1 Tenure: Freehold Three-bedroom maisonette in popular St Judes, PL4 Pilkington Estates - Stoke Added < 7 days 01752 942199",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
+   "status": "active"
+  },
+  "https://www.onthemarket.com/details/20849945/": {
+   "id": "https://www.onthemarket.com/details/20849945/",
+   "url": "https://www.onthemarket.com/details/20849945/",
+   "title": "Sea View Avenue, Plymouth",
+   "price": 135000,
+   "card_text": "Added yesterday £135,000 Sea View Avenue, Plymouth Flat 2 1 Tenure: Share of freehold (161 years remaining) First Floor Apartment Chain-free DC Lane - Plymouth Added yesterday 01752 948285",
+   "source": "onthemarket",
+   "source_name": "OnTheMarket (portal)",
+   "has_address": true,
+   "flags": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
    "status": "active"
   }
  },
  "events": [
-  {
-   "type": "new",
-   "id": "https://www.onthemarket.com/details/19649536/",
-   "title": "Bayswater Road, Plymouth PL1",
-   "url": "https://www.onthemarket.com/details/19649536/",
-   "price": 160000,
-   "old_price": null,
-   "source": "OnTheMarket (portal)",
-   "flags": [
-    "Over budget — stretch (above £140,000)"
-   ],
-   "date": "2026-07-23"
-  },
-  {
-   "type": "new",
-   "id": "https://www.onthemarket.com/details/19856242/",
-   "title": "78 Durham Avenue, Plymouth, Devon PL4 8SR",
-   "url": "https://www.onthemarket.com/details/19856242/",
-   "price": 100000,
-   "old_price": null,
-   "source": "OnTheMarket (portal)",
-   "flags": [
-    "Auction"
-   ],
-   "date": "2026-07-23"
-  },
-  {
-   "type": "new",
-   "id": "https://www.onthemarket.com/details/18410438/",
-   "title": "North Road West, Plymouth PL1",
-   "url": "https://www.onthemarket.com/details/18410438/",
-   "price": 80000,
-   "old_price": null,
-   "source": "OnTheMarket (portal)",
-   "flags": [],
-   "date": "2026-07-23"
-  },
   {
    "type": "new",
    "id": "https://www.onthemarket.com/details/19776211/",
@@ -3957,18 +3934,46 @@
    "source": "OnTheMarket (portal)",
    "flags": [],
    "date": "2026-11-30"
+  },
+  {
+   "type": "new",
+   "id": "https://www.onthemarket.com/details/20849945/",
+   "title": "Sea View Avenue, Plymouth",
+   "url": "https://www.onthemarket.com/details/20849945/",
+   "price": 135000,
+   "old_price": null,
+   "source": "OnTheMarket (portal)",
+   "flags": [],
+   "date": "2026-12-02"
+  },
+  {
+   "type": "removed",
+   "id": "https://www.onthemarket.com/details/20577567/",
+   "title": "14 Francis Street, Plymouth, Devon PL1 5JZ",
+   "url": "https://www.onthemarket.com/details/20577567/",
+   "price": 95000,
+   "old_price": null,
+   "source": "OnTheMarket (portal)",
+   "flags": [
+    "Auction"
+   ],
+   "date": "2026-12-02"
+  },
+  {
+   "type": "removed",
+   "id": "https://www.onthemarket.com/details/20738902/",
+   "title": "Alexandra Road,Mutley,Plymouth,PL4 7EE",
+   "url": "https://www.onthemarket.com/details/20738902/",
+   "price": 140000,
+   "old_price": null,
+   "source": "OnTheMarket (portal)",
+   "flags": [
+    "Auction"
+   ],
+   "date": "2026-12-02"
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-04T14:44:03Z",
-   "found": 24,
-   "events": 1,
-   "failed_sources": [
-    "Atwell Martin Plymouth (agent)",
-    "Cross Keys Estates (agent)"
-   ]
-  },
   {
    "at": "2026-11-04T22:43:20Z",
    "found": 25,
@@ -4409,6 +4414,15 @@
    "at": "2026-11-30T19:32:27Z",
    "found": 26,
    "events": 2,
+   "failed_sources": [
+    "Atwell Martin Plymouth (agent)",
+    "Cross Keys Estates (agent)"
+   ]
+  },
+  {
+   "at": "2026-12-02T03:07:58Z",
+   "found": 25,
+   "events": 3,
    "failed_sources": [
     "Atwell Martin Plymouth (agent)",
     "Cross Keys Estates (agent)"
