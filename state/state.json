@@ -1455,7 +1455,7 @@
    "url": "https://www.onthemarket.com/details/20376135/",
    "title": "Alvington Street, Plymouth PL4",
    "price": 160000,
-   "card_text": "Reduced £160,000 Alvington Street, Plymouth PL4 Terraced house 2 1 Tenure: Freehold Two Bedroom Bay Fronted Home Chain-free Clever Estate Agents - Plymouth Reduced > 14 days 01752 876114",
+   "card_text": "£160,000 Alvington Street, Plymouth PL4 Terraced house 2 1 Tenure: Freehold Two Bedroom Bay Fronted Home Chain-free Clever Estate Agents - Plymouth Added > 14 days 01752 876114",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -1547,7 +1547,7 @@
    "url": "https://www.onthemarket.com/details/20849945/",
    "title": "Sea View Avenue, Plymouth",
    "price": 135000,
-   "card_text": "Recently added £135,000 Sea View Avenue, Plymouth Flat 2 1 Tenure: Share of freehold (161 years remaining) First Floor Apartment Chain-free DC Lane - Plymouth Added < 7 days 01752 948285",
+   "card_text": "£135,000 Sea View Avenue, Plymouth Flat 2 1 Tenure: Share of freehold (161 years remaining) First Floor Apartment Chain-free DC Lane - Plymouth Added < 7 days 01752 948285",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -1555,33 +1555,37 @@
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-04",
    "status": "active"
+  },
+  "https://www.onthemarket.com/details/18766911/": {
+   "id": "https://www.onthemarket.com/details/18766911/",
+   "url": "https://www.onthemarket.com/details/18766911/",
+   "title": "Apsley Court, Siding Road, Mutley, Plymouth. Stylish two-bed flat with parking, Juliet balcony and prime city location",
+   "price": 110000,
+   "card_text": "Added today £110,000 Apsley Court, Siding Road, Mutley, Plymouth. Stylish two-bed flat with parking, Juliet balcony and prime city location Flat 2 1 Stylish two-bed flat with parking, Juliet balcony and prime city location Large living room open plan with Kitchen. Falcon Property - Plymouth Added today 01752 948765",
+   "source": "onthemarket",
+   "source_name": "OnTheMarket (portal)",
+   "has_address": true,
+   "flags": [],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "status": "active"
+  },
+  "https://www.onthemarket.com/details/20870921/": {
+   "id": "https://www.onthemarket.com/details/20870921/",
+   "url": "https://www.onthemarket.com/details/20870921/",
+   "title": "Alexandra Road, Plymouth",
+   "price": 115000,
+   "card_text": "Added today Guide price £115,000 Alexandra Road, Plymouth Flat 1 1 Tenure: Share of freehold First Floor Flat One Double Bedroom Spacious Living/Dining Room Chain-free haart Estate Agents - Plymouth Added today 01752 948694",
+   "source": "onthemarket",
+   "source_name": "OnTheMarket (portal)",
+   "has_address": true,
+   "flags": [],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "status": "active"
   }
  },
  "events": [
-  {
-   "type": "new",
-   "id": "https://www.onthemarket.com/details/18579390/",
-   "title": "Ford Park Road, Plymouth PL4",
-   "url": "https://www.onthemarket.com/details/18579390/",
-   "price": 160000,
-   "old_price": null,
-   "source": "OnTheMarket (portal)",
-   "flags": [
-    "Over budget — stretch (above £140,000)"
-   ],
-   "date": "2026-07-23"
-  },
-  {
-   "type": "new",
-   "id": "https://www.onthemarket.com/details/19713473/",
-   "title": "Bayswater Road, North Road West, Plymouth. City Living Made Easy – Spacious Two-Bed Apartment with Allocated Parking",
-   "url": "https://www.onthemarket.com/details/19713473/",
-   "price": 120000,
-   "old_price": null,
-   "source": "OnTheMarket (portal)",
-   "flags": [],
-   "date": "2026-07-23"
-  },
   {
    "type": "new",
    "id": "https://www.onthemarket.com/details/18384021/",
@@ -3975,18 +3979,31 @@
     "Auction"
    ],
    "date": "2026-12-04"
+  },
+  {
+   "type": "new",
+   "id": "https://www.onthemarket.com/details/18766911/",
+   "title": "Apsley Court, Siding Road, Mutley, Plymouth. Stylish two-bed flat with parking, Juliet balcony and prime city location",
+   "url": "https://www.onthemarket.com/details/18766911/",
+   "price": 110000,
+   "old_price": null,
+   "source": "OnTheMarket (portal)",
+   "flags": [],
+   "date": "2026-12-04"
+  },
+  {
+   "type": "new",
+   "id": "https://www.onthemarket.com/details/20870921/",
+   "title": "Alexandra Road, Plymouth",
+   "url": "https://www.onthemarket.com/details/20870921/",
+   "price": 115000,
+   "old_price": null,
+   "source": "OnTheMarket (portal)",
+   "flags": [],
+   "date": "2026-12-04"
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-05T22:44:35Z",
-   "found": 25,
-   "events": 0,
-   "failed_sources": [
-    "Atwell Martin Plymouth (agent)",
-    "Cross Keys Estates (agent)"
-   ]
-  },
   {
    "at": "2026-11-06T14:27:14Z",
    "found": 24,
@@ -4426,6 +4443,15 @@
   {
    "at": "2026-12-04T09:13:32Z",
    "found": 24,
+   "events": 2,
+   "failed_sources": [
+    "Atwell Martin Plymouth (agent)",
+    "Cross Keys Estates (agent)"
+   ]
+  },
+  {
+   "at": "2026-12-04T23:59:51Z",
+   "found": 26,
    "events": 2,
    "failed_sources": [
     "Atwell Martin Plymouth (agent)",
