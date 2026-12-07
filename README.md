@@ -87,7 +87,7 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-06T23:29:22Z — 26 active matches._
+_Last run: 2026-12-07T19:57:46Z — 25 active matches._
 
 > ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
@@ -105,7 +105,6 @@ _Last run: 2026-12-06T23:29:22Z — 26 active matches._
 | £115,000 | [Alexandra Road, Plymouth](https://www.onthemarket.com/details/20870921/) | OnTheMarket (portal) | — |
 | £120,000 | [Ladysmith Road, Plymouth](https://www.onthemarket.com/details/20381777/) | OnTheMarket (portal) | — |
 | £130,000 | [Laira Street, St Judes, Plymouth. Prime City-Centre Project – Spacious 3 Double Bedroom Home Packed with Potential](https://www.onthemarket.com/details/19776211/) | OnTheMarket (portal) | — |
-| £130,000 | [Stuart Road, Pennycomequick, Plymouth. Stylish Period Apartment with Two Double Bedrooms, Balcony & Share of...](https://www.onthemarket.com/details/20430782/) | OnTheMarket (portal) | — |
 | £130,000 | [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20696474/) | OnTheMarket (portal) | — |
 | £130,000 | [Wyndham Square, Stonehouse, Plymouth. Spacious 3 bedroom maisonette in a central location sold with no chain!!](https://www.onthemarket.com/details/20756660/) | OnTheMarket (portal) | — |
 | £130,000 | [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) | OnTheMarket (portal) | Auction |
@@ -122,6 +121,7 @@ _Last run: 2026-12-06T23:29:22Z — 26 active matches._
 
 ### Recent events
 
+- `2026-12-07` **REMOVED** — [Stuart Road, Pennycomequick, Plymouth. Stylish Period Apartment with Two Double Bedrooms, Balcony & Share of...](https://www.onthemarket.com/details/20430782/) (OnTheMarket (portal))
 - `2026-12-04` **NEW £115,000** — [Alexandra Road, Plymouth](https://www.onthemarket.com/details/20870921/) (OnTheMarket (portal))
 - `2026-12-04` **NEW £110,000** — [Apsley Court, Siding Road, Mutley, Plymouth. Stylish two-bed flat with parking, Juliet balcony and prime city location](https://www.onthemarket.com/details/18766911/) (OnTheMarket (portal))
 - `2026-12-04` **REMOVED** — [Constantine Street, Plymouth, Devon, PL4](https://www.onthemarket.com/details/20447369/) (OnTheMarket (portal))  ⚠ Auction
@@ -146,5 +146,4 @@ _Last run: 2026-12-06T23:29:22Z — 26 active matches._
 - `2026-11-16` **PRICE £110,000 → £100,000** — [14 Francis Street, Plymouth, Devon PL1 5JZ](https://www.onthemarket.com/details/20577567/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-11-13` **REMOVED** — [St. James Place West, The Hoe, Plymouth](https://www.langtownandcountry.com/property/st-james-place-west-the-hoe-plymouth/) (Lang Town & Country (agent))  ⚠ Over budget — stretch (above £140,000)
 - `2026-11-13` **NEW £130,000** — [Wyndham Square, Stonehouse, Plymouth. Spacious 3 bedroom maisonette in a central location sold with no chain!!](https://www.onthemarket.com/details/20756660/) (OnTheMarket (portal))
-- `2026-11-12` **REMOVED** — [Alexandra Road,Mutley,Plymouth,PL4 7EE](https://www.onthemarket.com/details/20738902/) (OnTheMarket (portal))  ⚠ Auction
 <!--HUNT:END-->
