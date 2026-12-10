@@ -87,7 +87,7 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-09T21:25:01Z — 26 active matches._
+_Last run: 2026-12-10T23:10:52Z — 27 active matches._
 
 > ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
@@ -119,9 +119,11 @@ _Last run: 2026-12-09T21:25:01Z — 26 active matches._
 | £160,000 | [Victoria Avenue, Plymouth, Devon, PL1](https://www.onthemarket.com/details/20083635/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Alvington Street, Plymouth PL4](https://www.onthemarket.com/details/20376135/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Providence Street, Plymouth PL4](https://www.onthemarket.com/details/18711544/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
+| £160,000 | [Derry Avenue, Plymouth PL4](https://www.onthemarket.com/details/20740162/) | OnTheMarket (portal) | Auction; Over budget — stretch (above £140,000) |
 
 ### Recent events
 
+- `2026-12-10` **NEW £160,000** — [Derry Avenue, Plymouth PL4](https://www.onthemarket.com/details/20740162/) (OnTheMarket (portal))  ⚠ Auction; Over budget — stretch (above £140,000)
 - `2026-12-09` **REMOVED** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884225/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-09` **REMOVED** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884207/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-09` **REMOVED** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884190/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
@@ -146,5 +148,4 @@ _Last run: 2026-12-09T21:25:01Z — 26 active matches._
 - `2026-11-26` **NEW £140,000** — [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-11-25` **REMOVED** — [41 Prince Maurice Road, Plymouth, Devon, PL4 7LJ](https://www.onthemarket.com/details/20695964/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-11-25` **REMOVED** — [Arundel Crescent, Devon PL1](https://www.onthemarket.com/details/20434701/) (OnTheMarket (portal))
-- `2026-11-25` **REMOVED** — [FFF, 16 Bishops Place, The Hoe Plymouth. Contemporary coastal living close to Plymouth Hoe and the vibrant waterfront.](https://www.onthemarket.com/details/19932652/) (OnTheMarket (portal))
 <!--HUNT:END-->
