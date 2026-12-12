@@ -87,9 +87,9 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-11T23:46:17Z — 26 active matches._
+_Last run: 2026-12-12T22:31:00Z — 27 active matches._
 
-> ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
+> ⚠ Sources that failed this run: Lang Town & Country (agent), Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
 | Price | Property | Source | Flags |
 |---|---|---|---|
@@ -115,6 +115,7 @@ _Last run: 2026-12-11T23:46:17Z — 26 active matches._
 | £145,000 | [The Barbican, Plymouth](https://www.onthemarket.com/details/20101752/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £150,000 | [Plymouth, Devon PL4](https://www.onthemarket.com/details/20883728/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £155,000 | [Bayswater Road, Plymouth PL1](https://www.onthemarket.com/details/19649536/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
+| £155,000 | [Bayswater Road, Plymouth](https://www.onthemarket.com/details/20948860/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Victoria Avenue, Plymouth](https://www.onthemarket.com/details/20139475/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Victoria Avenue, Plymouth, Devon, PL1](https://www.onthemarket.com/details/20083635/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Alvington Street, Plymouth PL4](https://www.onthemarket.com/details/20376135/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
@@ -122,6 +123,7 @@ _Last run: 2026-12-11T23:46:17Z — 26 active matches._
 
 ### Recent events
 
+- `2026-12-12` **NEW £155,000** — [Bayswater Road, Plymouth](https://www.onthemarket.com/details/20948860/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-11` **REMOVED** — [Derry Avenue, Plymouth PL4](https://www.onthemarket.com/details/20740162/) (OnTheMarket (portal))  ⚠ Auction; Over budget — stretch (above £140,000)
 - `2026-12-10` **NEW £160,000** — [Derry Avenue, Plymouth PL4](https://www.onthemarket.com/details/20740162/) (OnTheMarket (portal))  ⚠ Auction; Over budget — stretch (above £140,000)
 - `2026-12-09` **REMOVED** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884225/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
@@ -146,5 +148,4 @@ _Last run: 2026-12-11T23:46:17Z — 26 active matches._
 - `2026-11-27` **REMOVED** — [41 Prince Maurice Road, Plymouth, Devon, PL4 7LJ](https://www.onthemarket.com/details/20818081/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-11-27` **PRICE £100,000 → £95,000** — [14 Francis Street, Plymouth, Devon PL1 5JZ](https://www.onthemarket.com/details/20577567/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-11-26` **NEW £140,000** — [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) (OnTheMarket (portal))  ⚠ Auction
-- `2026-11-25` **REMOVED** — [41 Prince Maurice Road, Plymouth, Devon, PL4 7LJ](https://www.onthemarket.com/details/20695964/) (OnTheMarket (portal))  ⚠ Auction
 <!--HUNT:END-->
