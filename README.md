@@ -87,7 +87,7 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-13T21:59:11Z — 27 active matches._
+_Last run: 2026-12-15T02:15:20Z — 25 active matches._
 
 > ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
@@ -101,28 +101,30 @@ _Last run: 2026-12-13T21:59:11Z — 27 active matches._
 | £100,000 | [Palmerston Street, Plymouth PL1](https://www.onthemarket.com/details/20883469/) | OnTheMarket (portal) | — |
 | £105,000 | [Grenville Road, Plymouth, Devon, PL4](https://www.onthemarket.com/details/18945894/) | OnTheMarket (portal) | — |
 | £110,000 | [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20627767/) | OnTheMarket (portal) | — |
-| £110,000 | [Apsley Court, Siding Road, Mutley, Plymouth. Stylish two-bed flat with parking, Juliet balcony and prime city location](https://www.onthemarket.com/details/18766911/) | OnTheMarket (portal) | — |
 | £115,000 | [Alexandra Road, Plymouth](https://www.onthemarket.com/details/20870921/) | OnTheMarket (portal) | — |
 | £120,000 | [Ladysmith Road, Plymouth](https://www.onthemarket.com/details/20381777/) | OnTheMarket (portal) | — |
 | £130,000 | [Laira Street, St Judes, Plymouth. Prime City-Centre Project – Spacious 3 Double Bedroom Home Packed with Potential](https://www.onthemarket.com/details/19776211/) | OnTheMarket (portal) | — |
 | £130,000 | [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20696474/) | OnTheMarket (portal) | — |
-| £130,000 | [Wyndham Square, Stonehouse, Plymouth. Spacious 3 bedroom maisonette in a central location sold with no chain!!](https://www.onthemarket.com/details/20756660/) | OnTheMarket (portal) | — |
 | £130,000 | [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) | OnTheMarket (portal) | Auction |
 | £135,000 | [Hotham Place, Plymouth, Devon, PL1](https://www.onthemarket.com/details/20675025/) | OnTheMarket (portal) | Auction |
 | £135,000 | [Sea View Avenue, Plymouth](https://www.onthemarket.com/details/20849945/) | OnTheMarket (portal) | — |
-| £140,000 | [Exeter Street, Chain-Free|Two Double Bedrooms,  Balcony , Prime City Centre Location](https://www.onthemarket.com/details/17171237/) | OnTheMarket (portal) | — |
+| £140,000 | [Exeter Street, Chain-Free | Two Double Bedrooms,  Balcony , Prime City Centre Location](https://www.onthemarket.com/details/17171237/) | OnTheMarket (portal) | — |
 | £140,000 | [39 Alexandra Road, Mutley, Plymouth, Devon PL4 7EE](https://www.onthemarket.com/details/20707264/) | OnTheMarket (portal) | Auction |
 | £145,000 | [The Barbican, Plymouth](https://www.onthemarket.com/details/20101752/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £150,000 | [Plymouth, Devon PL4](https://www.onthemarket.com/details/20883728/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
+| £150,000 | [Wembury Road, Elburton, Plymouth](https://www.langtownandcountry.com/property/wembury-road-elburton-plymouth/) | Lang Town & Country (agent) | Over budget — stretch (above £140,000) |
 | £155,000 | [Bayswater Road, Plymouth PL1](https://www.onthemarket.com/details/19649536/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £155,000 | [Bayswater Road, Plymouth](https://www.onthemarket.com/details/20948860/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Victoria Avenue, Plymouth](https://www.onthemarket.com/details/20139475/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Victoria Avenue, Plymouth, Devon, PL1](https://www.onthemarket.com/details/20083635/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 | £160,000 | [Alvington Street, Plymouth PL4](https://www.onthemarket.com/details/20376135/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
-| £160,000 | [Providence Street, Plymouth PL4](https://www.onthemarket.com/details/18711544/) | OnTheMarket (portal) | Over budget — stretch (above £140,000) |
 
 ### Recent events
 
+- `2026-12-15` **REMOVED** — [Apsley Court, Siding Road, Mutley, Plymouth. Stylish two-bed flat with parking, Juliet balcony and prime city location](https://www.onthemarket.com/details/18766911/) (OnTheMarket (portal))
+- `2026-12-15` **REMOVED** — [Providence Street, Plymouth PL4](https://www.onthemarket.com/details/18711544/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
+- `2026-12-15` **REMOVED** — [Wyndham Square, Stonehouse, Plymouth. Spacious 3 bedroom maisonette in a central location sold with no chain!!](https://www.onthemarket.com/details/20756660/) (OnTheMarket (portal))
+- `2026-12-15` **NEW £150,000** — [Wembury Road, Elburton, Plymouth](https://www.langtownandcountry.com/property/wembury-road-elburton-plymouth/) (Lang Town & Country (agent))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-12` **NEW £155,000** — [Bayswater Road, Plymouth](https://www.onthemarket.com/details/20948860/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-11` **REMOVED** — [Derry Avenue, Plymouth PL4](https://www.onthemarket.com/details/20740162/) (OnTheMarket (portal))  ⚠ Auction; Over budget — stretch (above £140,000)
 - `2026-12-10` **NEW £160,000** — [Derry Avenue, Plymouth PL4](https://www.onthemarket.com/details/20740162/) (OnTheMarket (portal))  ⚠ Auction; Over budget — stretch (above £140,000)
@@ -144,8 +146,4 @@ _Last run: 2026-12-13T21:59:11Z — 27 active matches._
 - `2026-12-02` **REMOVED** — [14 Francis Street, Plymouth, Devon PL1 5JZ](https://www.onthemarket.com/details/20577567/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-12-02` **NEW £135,000** — [Sea View Avenue, Plymouth](https://www.onthemarket.com/details/20849945/) (OnTheMarket (portal))
 - `2026-11-30` **NEW £110,000** — [Plymouth, Devon PL4](https://www.onthemarket.com/details/20838443/) (OnTheMarket (portal))
-- `2026-11-30` **NEW £160,000** — [Providence Street, Plymouth PL4](https://www.onthemarket.com/details/18711544/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
-- `2026-11-27` **REMOVED** — [41 Prince Maurice Road, Plymouth, Devon, PL4 7LJ](https://www.onthemarket.com/details/20818081/) (OnTheMarket (portal))  ⚠ Auction
-- `2026-11-27` **PRICE £100,000 → £95,000** — [14 Francis Street, Plymouth, Devon PL1 5JZ](https://www.onthemarket.com/details/20577567/) (OnTheMarket (portal))  ⚠ Auction
-- `2026-11-26` **NEW £140,000** — [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) (OnTheMarket (portal))  ⚠ Auction
 <!--HUNT:END-->
