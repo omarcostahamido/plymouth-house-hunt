@@ -1283,7 +1283,7 @@
    "flags": [],
    "first_seen": "2026-10-26",
    "last_seen": "2026-12-18",
-   "status": "active"
+   "status": "removed"
   },
   "https://www.onthemarket.com/details/17879716/": {
    "id": "https://www.onthemarket.com/details/17879716/",
@@ -1707,35 +1707,25 @@
     "Over budget — stretch (above £140,000)"
    ],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "status": "active"
+  },
+  "https://www.onthemarket.com/details/20986292/": {
+   "id": "https://www.onthemarket.com/details/20986292/",
+   "url": "https://www.onthemarket.com/details/20986292/",
+   "title": "Hands Off Plymouth Apartment, Plymouth",
+   "price": 110000,
+   "card_text": "Added today Offers in region of £110,000 Hands Off Plymouth Apartment, Plymouth Flat 1 1 High Returns 17.6% projected regional property price growth by 2030 Online viewing Chain-free RW Invest- Liverpool Added today 0151 382 4452",
+   "source": "onthemarket",
+   "source_name": "OnTheMarket (portal)",
+   "has_address": true,
+   "flags": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "status": "active"
   }
  },
  "events": [
-  {
-   "type": "new",
-   "id": "https://www.onthemarket.com/details/20049676/",
-   "title": "The Cargo, Plymouth PL1",
-   "url": "https://www.onthemarket.com/details/20049676/",
-   "price": 130000,
-   "old_price": null,
-   "source": "OnTheMarket (portal)",
-   "flags": [],
-   "date": "2026-07-31"
-  },
-  {
-   "type": "new",
-   "id": "https://www.langtownandcountry.com/property/seymour-avenue-st-judes-plymouth/",
-   "title": "Seymour Avenue, St Judes, Plymouth.",
-   "url": "https://www.langtownandcountry.com/property/seymour-avenue-st-judes-plymouth/",
-   "price": 155000,
-   "old_price": null,
-   "source": "Lang Town & Country (agent)",
-   "flags": [
-    "Over budget — stretch (above £140,000)"
-   ],
-   "date": "2026-08-03"
-  },
   {
    "type": "new",
    "id": "https://www.onthemarket.com/details/20066251/",
@@ -4139,18 +4129,31 @@
    "source": "OnTheMarket (portal)",
    "flags": [],
    "date": "2026-12-16"
+  },
+  {
+   "type": "new",
+   "id": "https://www.onthemarket.com/details/20986292/",
+   "title": "Hands Off Plymouth Apartment, Plymouth",
+   "url": "https://www.onthemarket.com/details/20986292/",
+   "price": 110000,
+   "old_price": null,
+   "source": "OnTheMarket (portal)",
+   "flags": [],
+   "date": "2026-12-18"
+  },
+  {
+   "type": "removed",
+   "id": "https://www.onthemarket.com/details/20627767/",
+   "title": "Hands Off Plymouth Apartment, Plymouth",
+   "url": "https://www.onthemarket.com/details/20627767/",
+   "price": 110000,
+   "old_price": null,
+   "source": "OnTheMarket (portal)",
+   "flags": [],
+   "date": "2026-12-18"
   }
  ],
  "runs": [
-  {
-   "at": "2026-11-14T21:36:51Z",
-   "found": 23,
-   "events": 0,
-   "failed_sources": [
-    "Atwell Martin Plymouth (agent)",
-    "Cross Keys Estates (agent)"
-   ]
-  },
   {
    "at": "2026-11-15T14:08:37Z",
    "found": 23,
@@ -4595,6 +4598,15 @@
    "events": 0,
    "failed_sources": [
     "Lang Town & Country (agent)",
+    "Atwell Martin Plymouth (agent)",
+    "Cross Keys Estates (agent)"
+   ]
+  },
+  {
+   "at": "2026-12-18T21:15:23Z",
+   "found": 22,
+   "events": 2,
+   "failed_sources": [
     "Atwell Martin Plymouth (agent)",
     "Cross Keys Estates (agent)"
    ]
