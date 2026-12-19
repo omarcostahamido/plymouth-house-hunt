@@ -87,7 +87,7 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-18T21:15:23Z — 22 active matches._
+_Last run: 2026-12-19T12:34:37Z — 21 active matches._
 
 > ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
@@ -103,7 +103,6 @@ _Last run: 2026-12-18T21:15:23Z — 22 active matches._
 | £110,000 | [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20986292/) | OnTheMarket (portal) | — |
 | £130,000 | [Laira Street, St Judes, Plymouth. Prime City-Centre Project – Spacious 3 Double Bedroom Home Packed with Potential](https://www.onthemarket.com/details/19776211/) | OnTheMarket (portal) | — |
 | £130,000 | [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20696474/) | OnTheMarket (portal) | — |
-| £130,000 | [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) | OnTheMarket (portal) | Auction |
 | £135,000 | [Hotham Place, Plymouth, Devon, PL1](https://www.onthemarket.com/details/20675025/) | OnTheMarket (portal) | Auction |
 | £135,000 | [Sea View Avenue, Plymouth](https://www.onthemarket.com/details/20849945/) | OnTheMarket (portal) | — |
 | £140,000 | [Exeter Street, Chain-Free | Two Double Bedrooms,  Balcony , Prime City Centre Location](https://www.onthemarket.com/details/17171237/) | OnTheMarket (portal) | — |
@@ -118,6 +117,7 @@ _Last run: 2026-12-18T21:15:23Z — 22 active matches._
 
 ### Recent events
 
+- `2026-12-19` **REMOVED** — [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-12-18` **REMOVED** — [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20627767/) (OnTheMarket (portal))
 - `2026-12-18` **NEW £110,000** — [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20986292/) (OnTheMarket (portal))
 - `2026-12-16` **REMOVED** — [Alexandra Road, Plymouth](https://www.onthemarket.com/details/20870921/) (OnTheMarket (portal))
@@ -142,5 +142,4 @@ _Last run: 2026-12-18T21:15:23Z — 22 active matches._
 - `2026-12-07` **REMOVED** — [Stuart Road, Pennycomequick, Plymouth. Stylish Period Apartment with Two Double Bedrooms, Balcony & Share of...](https://www.onthemarket.com/details/20430782/) (OnTheMarket (portal))
 - `2026-12-04` **NEW £115,000** — [Alexandra Road, Plymouth](https://www.onthemarket.com/details/20870921/) (OnTheMarket (portal))
 - `2026-12-04` **NEW £110,000** — [Apsley Court, Siding Road, Mutley, Plymouth. Stylish two-bed flat with parking, Juliet balcony and prime city location](https://www.onthemarket.com/details/18766911/) (OnTheMarket (portal))
-- `2026-12-04` **REMOVED** — [Constantine Street, Plymouth, Devon, PL4](https://www.onthemarket.com/details/20447369/) (OnTheMarket (portal))  ⚠ Auction
 <!--HUNT:END-->
