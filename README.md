@@ -87,9 +87,9 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-20T12:40:40Z — 21 active matches._
+_Last run: 2026-12-20T20:37:52Z — 21 active matches._
 
-> ⚠ Sources that failed this run: Lang Town & Country (agent), Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
+> ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
 | Price | Property | Source | Flags |
 |---|---|---|---|
