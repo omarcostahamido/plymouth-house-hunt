@@ -182,7 +182,7 @@
    "url": "https://www.onthemarket.com/details/18945894/",
    "title": "Grenville Road, Plymouth, Devon, PL4",
    "price": 105000,
-   "card_text": "Featured Property £105,000 Grenville Road, Plymouth, Devon, PL4 Flat 1 1 Tenure: Share of freehold (998 years remaining) 1 Bed Flat Private Roof Terrace Nearest station 1.1mi. Fulfords - Plymouth Added > 14 days 01752 259982",
+   "card_text": "Spotlight Property £105,000 Grenville Road, Plymouth, Devon, PL4 Flat 1 1 Tenure: Share of freehold (998 years remaining) 1 Bed Flat Private Roof Terrace Nearest station 1.1mi. Fulfords - Plymouth Added > 14 days 01752 259982",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -1079,7 +1079,7 @@
    "url": "https://www.onthemarket.com/details/20083635/",
    "title": "Victoria Avenue, Plymouth, Devon, PL1",
    "price": 160000,
-   "card_text": "Featured Property £160,000 Victoria Avenue, Plymouth, Devon, PL1 Terraced house 3 1 Tenure: Freehold Three Bedrooms Period Property Close to Victoria Park Chain-free Miller - Plymouth Added > 14 days 01752 259485",
+   "card_text": "Spotlight Property £160,000 Victoria Avenue, Plymouth, Devon, PL1 Terraced house 3 1 Tenure: Freehold Three Bedrooms Period Property Close to Victoria Park Miller - Plymouth Added > 14 days 01752 259485",
    "source": "onthemarket",
    "source_name": "OnTheMarket (portal)",
    "has_address": true,
@@ -4157,15 +4157,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-17T23:54:47Z",
-   "found": 22,
-   "events": 0,
-   "failed_sources": [
-    "Atwell Martin Plymouth (agent)",
-    "Cross Keys Estates (agent)"
-   ]
-  },
-  {
    "at": "2026-11-18T15:51:06Z",
    "found": 23,
    "events": 0,
@@ -4608,6 +4599,15 @@
    "at": "2026-12-21T15:50:57Z",
    "found": 20,
    "events": 1,
+   "failed_sources": [
+    "Atwell Martin Plymouth (agent)",
+    "Cross Keys Estates (agent)"
+   ]
+  },
+  {
+   "at": "2026-12-21T23:41:43Z",
+   "found": 20,
+   "events": 0,
    "failed_sources": [
     "Atwell Martin Plymouth (agent)",
     "Cross Keys Estates (agent)"
