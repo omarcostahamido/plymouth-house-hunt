@@ -87,7 +87,7 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-22T22:12:14Z — 20 active matches._
+_Last run: 2026-12-23T14:04:51Z — 21 active matches._
 
 > ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
@@ -100,6 +100,7 @@ _Last run: 2026-12-22T22:12:14Z — 20 active matches._
 | £100,000 | [Fully Managed Plymouth Flat, Plymouth City Centre](https://www.onthemarket.com/details/20800563/) | OnTheMarket (portal) | — |
 | £100,000 | [Palmerston Street, Plymouth PL1](https://www.onthemarket.com/details/20883469/) | OnTheMarket (portal) | — |
 | £105,000 | [Grenville Road, Plymouth, Devon, PL4](https://www.onthemarket.com/details/18945894/) | OnTheMarket (portal) | — |
+| £110,000 | [Prince Maurice Road, Plymouth PL4](https://www.onthemarket.com/details/19489978/) | OnTheMarket (portal) | — |
 | £110,000 | [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20986292/) | OnTheMarket (portal) | — |
 | £130,000 | [Laira Street, St Judes, Plymouth. Prime City-Centre Project – Spacious 3 Double Bedroom Home Packed with Potential](https://www.onthemarket.com/details/19776211/) | OnTheMarket (portal) | — |
 | £130,000 | [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20696474/) | OnTheMarket (portal) | — |
@@ -116,6 +117,7 @@ _Last run: 2026-12-22T22:12:14Z — 20 active matches._
 
 ### Recent events
 
+- `2026-12-23` **PRICE £130,000 → £110,000** — [Prince Maurice Road, Plymouth PL4](https://www.onthemarket.com/details/19489978/) (OnTheMarket (portal))
 - `2026-12-21` **REMOVED** — [Wembury Road, Elburton, Plymouth](https://www.langtownandcountry.com/property/wembury-road-elburton-plymouth/) (Lang Town & Country (agent))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-19` **REMOVED** — [3 Blenheim Road, Plymouth, Devon](https://www.onthemarket.com/details/20820407/) (OnTheMarket (portal))  ⚠ Auction
 - `2026-12-18` **REMOVED** — [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20627767/) (OnTheMarket (portal))
@@ -140,5 +142,4 @@ _Last run: 2026-12-22T22:12:14Z — 20 active matches._
 - `2026-12-08` **NEW £150,000** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884207/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-08` **NEW £150,000** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884190/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-07` **REMOVED** — [Stuart Road, Pennycomequick, Plymouth. Stylish Period Apartment with Two Double Bedrooms, Balcony & Share of...](https://www.onthemarket.com/details/20430782/) (OnTheMarket (portal))
-- `2026-12-04` **NEW £115,000** — [Alexandra Road, Plymouth](https://www.onthemarket.com/details/20870921/) (OnTheMarket (portal))
 <!--HUNT:END-->
