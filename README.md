@@ -87,20 +87,18 @@ it up automatically.
 ## Current digest
 
 <!--HUNT:START-->
-_Last run: 2026-12-25T21:59:53Z — 19 active matches._
+_Last run: 2026-12-26T13:29:00Z — 17 active matches._
 
 > ⚠ Sources that failed this run: Atwell Martin Plymouth (agent), Cross Keys Estates (agent)
 
 | Price | Property | Source | Flags |
 |---|---|---|---|
 | £65,000 | [Arundel Crescent, Plymouth PL1](https://www.onthemarket.com/details/19274935/) | OnTheMarket (portal) | Leasehold? — check tenure; Shared ownership / share price |
-| £65,000 | [Arundel Crescent, Plymouth PL1](https://www.onthemarket.com/details/20676274/) | OnTheMarket (portal) | Leasehold? — check tenure; Shared ownership / share price |
 | £90,000 | [Ebrington Street, Plymouth, Devon, PL4](https://www.onthemarket.com/details/20169397/) | OnTheMarket (portal) | May have sitting tenants; Might be a letting, not a sale (agent feeds mix both) |
 | £90,000 | [Bayswater Road, Devon PL1](https://www.onthemarket.com/details/17863187/) | OnTheMarket (portal) | — |
 | £95,000 | [18 Providence Street, Plymouth, Devon, PL4 8JG](https://www.onthemarket.com/details/20788352/) | OnTheMarket (portal) | Auction |
 | £100,000 | [Palmerston Street, Plymouth PL1](https://www.onthemarket.com/details/20883469/) | OnTheMarket (portal) | — |
 | £105,000 | [Grenville Road, Plymouth, Devon, PL4](https://www.onthemarket.com/details/18945894/) | OnTheMarket (portal) | — |
-| £110,000 | [Prince Maurice Road, Plymouth PL4](https://www.onthemarket.com/details/19489978/) | OnTheMarket (portal) | — |
 | £130,000 | [Laira Street, St Judes, Plymouth. Prime City-Centre Project – Spacious 3 Double Bedroom Home Packed with Potential](https://www.onthemarket.com/details/19776211/) | OnTheMarket (portal) | — |
 | £135,000 | [Hotham Place, Plymouth, Devon, PL1](https://www.onthemarket.com/details/20675025/) | OnTheMarket (portal) | Auction |
 | £135,000 | [Sea View Avenue, Plymouth](https://www.onthemarket.com/details/20849945/) | OnTheMarket (portal) | — |
@@ -115,6 +113,8 @@ _Last run: 2026-12-25T21:59:53Z — 19 active matches._
 
 ### Recent events
 
+- `2026-12-26` **REMOVED** — [Arundel Crescent, Plymouth PL1](https://www.onthemarket.com/details/20676274/) (OnTheMarket (portal))  ⚠ Leasehold? — check tenure; Shared ownership / share price
+- `2026-12-26` **REMOVED** — [Prince Maurice Road, Plymouth PL4](https://www.onthemarket.com/details/19489978/) (OnTheMarket (portal))
 - `2026-12-24` **REMOVED** — [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20986292/) (OnTheMarket (portal))
 - `2026-12-24` **REMOVED** — [Fully Managed Plymouth Flat, Plymouth City Centre](https://www.onthemarket.com/details/20800563/) (OnTheMarket (portal))
 - `2026-12-24` **REMOVED** — [Hands Off Plymouth Apartment, Plymouth](https://www.onthemarket.com/details/20696474/) (OnTheMarket (portal))
@@ -138,6 +138,4 @@ _Last run: 2026-12-25T21:59:53Z — 19 active matches._
 - `2026-12-09` **REMOVED** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884207/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-09` **REMOVED** — [25 Armada Street, Devon PL4](https://www.onthemarket.com/details/20884190/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 - `2026-12-09` **REMOVED** — [Plymouth, Devon PL4](https://www.onthemarket.com/details/20838443/) (OnTheMarket (portal))
-- `2026-12-08` **NEW £100,000** — [Palmerston Street, Plymouth PL1](https://www.onthemarket.com/details/20883469/) (OnTheMarket (portal))
-- `2026-12-08` **NEW £150,000** — [Plymouth, Devon PL4](https://www.onthemarket.com/details/20883728/) (OnTheMarket (portal))  ⚠ Over budget — stretch (above £140,000)
 <!--HUNT:END-->
