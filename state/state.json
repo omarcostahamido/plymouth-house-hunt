@@ -4166,15 +4166,6 @@
  ],
  "runs": [
   {
-   "at": "2026-11-24T17:58:52Z",
-   "found": 25,
-   "events": 0,
-   "failed_sources": [
-    "Atwell Martin Plymouth (agent)",
-    "Cross Keys Estates (agent)"
-   ]
-  },
-  {
    "at": "2026-11-25T17:27:19Z",
    "found": 23,
    "events": 4,
@@ -4617,6 +4608,15 @@
    "at": "2026-12-27T13:40:57Z",
    "found": 17,
    "events": 1,
+   "failed_sources": [
+    "Atwell Martin Plymouth (agent)",
+    "Cross Keys Estates (agent)"
+   ]
+  },
+  {
+   "at": "2026-12-27T21:29:51Z",
+   "found": 17,
+   "events": 0,
    "failed_sources": [
     "Atwell Martin Plymouth (agent)",
     "Cross Keys Estates (agent)"
